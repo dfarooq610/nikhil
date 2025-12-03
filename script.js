@@ -124,12 +124,12 @@ function loadImage() {
             containerCenter.y = containerRect.height / 2;
             
             // Set initial positions with slight offsets from center
-            positions.red.x = containerCenter.x - displayWidth / 2 - 20;
-            positions.red.y = containerCenter.y - displayHeight / 2 - 20;
+            positions.red.x = containerCenter.x - displayWidth / 2 - 40;
+            positions.red.y = containerCenter.y - displayHeight / 2 - 40;
             positions.green.x = containerCenter.x - displayWidth / 2;
             positions.green.y = containerCenter.y - displayHeight / 2;
-            positions.blue.x = containerCenter.x - displayWidth / 2 + 20;
-            positions.blue.y = containerCenter.y - displayHeight / 2 + 20;
+            positions.blue.x = containerCenter.x - displayWidth / 2 + 40;
+            positions.blue.y = containerCenter.y - displayHeight / 2 + 40;
             
             // Set initial positions
             updatePositions();
